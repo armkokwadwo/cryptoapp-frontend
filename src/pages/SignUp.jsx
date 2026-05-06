@@ -144,6 +144,10 @@ function SignUp() {
               />
             </div>
 
+            <p className="text-xs text-center text-yellow-700 bg-yellow-50 border border-yellow-200 rounded-lg px-3 py-2">
+              ⚠️ Demo app — do not use your real password
+            </p>
+
             <button
               type="submit" disabled={loading}
               className="w-full py-4 text-sm font-bold text-white bg-blue-600 rounded-full hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"

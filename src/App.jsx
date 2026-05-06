@@ -5,20 +5,24 @@ import SignIn from './pages/SignIn.jsx'
 import SignUp from './pages/SignUp.jsx'
 import Profile from './pages/Profile.jsx'
 import ProtectedRoute from './components/common/ProtectedRoute.jsx'
+import DisclaimerBanner from './components/common/DisclaimerBanner.jsx'
 
 function App() {
   return (
-    <Routes>
-      <Route path="/"        element={<Home />} />
-      <Route path="/explore" element={<Explore />} />
-      <Route path="/signin"  element={<SignIn />} />
-      <Route path="/signup"  element={<SignUp />} />
-      <Route path="/profile" element={
-        <ProtectedRoute>
-          <Profile />
-        </ProtectedRoute>
-      } />
-    </Routes>
+    <>
+      <DisclaimerBanner />
+      <Routes>
+        <Route path="/"        element={<Home />} />
+        <Route path="/explore" element={<Explore />} />
+        <Route path="/signin"  element={<SignIn />} />
+        <Route path="/signup"  element={<SignUp />} />
+        <Route path="/profile" element={
+          <ProtectedRoute>
+            <Profile />
+          </ProtectedRoute>
+        } />
+      </Routes>
+    </>
   )
 }
 
